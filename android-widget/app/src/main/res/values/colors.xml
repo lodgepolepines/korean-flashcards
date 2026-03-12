@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#F8FAFC</color>
+    <color name="hanzi_color">#1a1a2e</color>
+    <color name="hangul_color">#3b82f6</color>
+    <color name="english_color">#4b5563</color>
+    <color name="pinyin_color">#6b7280</color>
+</resources>
