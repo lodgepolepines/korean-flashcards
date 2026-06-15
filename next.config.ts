@@ -1,16 +1,14 @@
 import type { NextConfig } from "next";
 
-const isProd = process.env.NODE_ENV === 'production';
+// meekwarrior.com is served from the apex of a custom domain on GitHub Pages,
+// so there is no basePath / assetPrefix (the site lives at "/").
 const nextConfig: NextConfig = {
-  output: 'export', // Enable static export
+  output: 'export', // Static export for GitHub Pages
   trailingSlash: true, // Helps with GitHub Pages routing
   reactStrictMode: true,
   images: {
-    unoptimized: true, // Disable default image optimization
-  },  
-  // Configure basePath for GitHub Pages
-  assetPrefix: isProd ? '/korean-flashcards/' : '',
-  basePath: isProd ? '/korean-flashcards' : '',
+    unoptimized: true, // Required for static export
+  },
 };
 
 module.exports = nextConfig;
