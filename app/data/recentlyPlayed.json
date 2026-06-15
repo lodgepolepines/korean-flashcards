@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-06-15T00:00:00.000Z",
+  "isPlaceholder": true,
+  "tracks": [
+    {
+      "name": "About You",
+      "artist": "The 1975",
+      "album": "Being Funny in a Foreign Language",
+      "albumArt": "",
+      "url": "https://open.spotify.com/track/0bvHB2x7vUd8h6mZbZZk1y",
+      "playedAt": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "name": "Birds of a Feather",
+      "artist": "Billie Eilish",
+      "album": "HIT ME HARD AND SOFT",
+      "albumArt": "",
+      "url": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+      "playedAt": "2026-06-14T23:30:00.000Z"
+    },
+    {
+      "name": "Sunflower",
+      "artist": "Post Malone, Swae Lee",
+      "album": "Spider-Man: Into the Spider-Verse",
+      "albumArt": "",
+      "url": "https://open.spotify.com/track/3KkXRkHbMCARz0aVfEt68P",
+      "playedAt": "2026-06-14T23:00:00.000Z"
+    }
+  ]
+}
